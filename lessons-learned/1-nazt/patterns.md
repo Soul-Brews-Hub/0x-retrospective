@@ -56,7 +56,35 @@ Reusable approaches and patterns that have proven effective.
 - Easier to browse
 - Natural chronological sorting
 - Works well even with many files
-**Related**: Issue #6
+**Related**: Issue #6, [2025-10-13_05-46](../../participants/1-nazt/2025-10-13_05-46_retrospective.md)
+
+### Pattern: Forward-Context Workflow for Multi-Participant Environments
+**Context**: Multi-participant workshops or shared learning environments where direct repository access creates conflicts
+**Implementation**:
+1. Participants create retrospectives locally (e.g., in `.tmp/` directory)
+2. Forward completed retrospectives as GitHub issues with 'context' label
+3. Organizers process issues asynchronously: save to proper location, extract lessons
+**Benefits**:
+- Zero merge conflicts - participants never push directly
+- Fully asynchronous - no coordination overhead
+- Scales linearly with participants
+- Organizers can batch process submissions
+- Can be automated with GitHub Actions
+**Related**: [2025-10-13_05-46](../../participants/1-nazt/2025-10-13_05-46_retrospective.md)
+
+### Pattern: Separation of Concerns in Documentation
+**Context**: Organizing knowledge in repositories with both chronological and categorical needs
+**Implementation**:
+- **Chronological docs** (retrospectives): Store in `participants/{id}/{YYYY-MM-DD_HH-MM}_type.md`
+- **Categorical knowledge** (lessons): Store in `lessons-learned/{id}/{category}.md`
+- **Templates**: Store in `templates/`
+- Each serves distinct purpose: retrospectives document what happened, lessons document how to apply learnings
+**Benefits**:
+- Easy to find specific types of information
+- Clear separation between raw documentation and extracted knowledge
+- Supports different access patterns (chronological vs. topical)
+- Lessons become reusable knowledge base
+**Related**: [2025-10-13_05-46](../../participants/1-nazt/2025-10-13_05-46_retrospective.md)
 
 ## Collaboration Patterns
 
