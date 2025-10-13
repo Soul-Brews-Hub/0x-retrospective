@@ -36,6 +36,17 @@ Errors made and lessons learned on how to avoid them.
 **Solution**: Moved to centralized `0x-retrospective` repository
 **Discovered**: [Issue #5](https://github.com/Soul-Brews-Hub/1-nazt-02-portfolio-vercel/issues/5)
 
+### Mistake: Direct Push to Shared Repositories Doesn't Scale
+**What Happened**: Initial workflow had participants clone 0x-retrospective and push directly
+**Why It Happened**: Seemed simpler initially - direct access without intermediate steps
+**How to Avoid**:
+- Consider what happens with 10+ participants working simultaneously
+- Think about merge conflicts and coordination overhead
+- Evaluate async vs sync workflows for scalability
+**Solution**: Implemented forward-context workflow - participants create locally, forward as issues, organizers process asynchronously
+**Impact**: Eliminated all conflicts, enabled true async participation, scales to any number of participants
+**Discovered**: [2025-10-13_05-46](../../participants/1-nazt/2025-10-13_05-46_retrospective.md)
+
 ## Communication
 
 *(No mistakes documented yet in this category)*

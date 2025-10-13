@@ -73,6 +73,41 @@ New tools, techniques, and insights discovered during the workshop.
 - Creates reusable knowledge base
 **Source**: [Issue #6](https://github.com/Soul-Brews-Hub/1-nazt-02-portfolio-vercel/issues/6)
 
+### Discovery: GitHub Actions Can Automate Retrospective Processing
+**What**: GitHub Actions can automate the organizer's workflow - trigger on issue with 'context' label → validate template → save to proper location → extract lessons → commit
+**When to Use**: When retrospective submission volume increases, or to reduce manual organizer overhead
+**How to Apply**:
+- Create workflow triggered by issue with specific label
+- Parse issue body for retrospective content
+- Validate required sections (AI Diary, Honest Feedback)
+- Save to `participants/{id}/{timestamp}_retrospective.md`
+- Optionally extract lessons to appropriate files
+- Commit and close issue with confirmation
+**Impact**:
+- Eliminates manual organizer processing
+- Provides immediate feedback to participants
+- Scales to handle high submission volume
+- Can validate template compliance automatically
+**Source**: [2025-10-13_05-46](../../participants/1-nazt/2025-10-13_05-46_retrospective.md), inspired by [laris-co/0xkm](https://github.com/laris-co/0xkm/blob/main/.github/workflows/compile-retrospective.yml)
+
+### Discovery: Assistant Playbooks Codify Workflow Knowledge
+**What**: Comprehensive documentation that codifies workflows, guardrails, and best practices in a format optimized for AI assistants
+**When to Use**: 
+- When workflows become stable and need to be repeatable
+- When multiple AI assistants need to follow same patterns
+- When onboarding new participants or assistants
+**How to Apply**:
+- Create clear, actionable documentation with specific commands
+- Include mindset/scope, guardrails, daily workflow, quickstart guides
+- Reference example implementations
+- Keep it as single source of truth
+**Impact**:
+- Any AI assistant can understand and follow established patterns
+- Reduces onboarding time from hours to minutes
+- Ensures consistency across sessions and participants
+- Documents rationale behind workflow decisions
+**Source**: [2025-10-13_05-46](../../participants/1-nazt/2025-10-13_05-46_retrospective.md), CLAUDE_PLAYBOOK.md
+
 ---
 
 *Last Updated: 2025-10-13*
