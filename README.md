@@ -34,6 +34,17 @@ This repository serves as the single source of truth for:
 - 39-firstnapat - *Coming soon*
 - *(Add more participants as they join)*
 
+## Lessons Learned
+
+Organized learnings extracted from retrospectives:
+
+- **[Lessons Learned Index](./lessons-learned/)** - Overview and how to use
+- **Individual Learnings**:
+  - [1-nazt](./lessons-learned/1-nazt/) - Patterns, mistakes, and discoveries
+- **Shared Learnings**:
+  - [Workshop Patterns](./lessons-learned/shared/workshop-patterns.md)
+  - [Common Challenges](./lessons-learned/shared/common-challenges.md)
+
 ## How to Contribute
 
 ### For Participants
