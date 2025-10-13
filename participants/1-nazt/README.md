@@ -9,8 +9,8 @@ Session retrospectives and learning documentation for Nat Weerawan's participati
 
 ## Session Index
 
-### 2025-10
-- [2025-10-13_04-32](./2025/10/2025-10-13_04-32_retrospective.md) - Organizational analysis and workflow understanding
+### 2025
+- [2025-10-13_04-32](./2025-10-13_04-32_retrospective.md) - Organizational analysis and workflow understanding
 
 ## Statistics
 - **Total Sessions**: 1
