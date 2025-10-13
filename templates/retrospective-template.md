@@ -71,11 +71,13 @@
 - Suggestions for improvement]
 
 ## Lessons Learned
+_Remember to update `lessons-learned/{participant-id}/patterns.md`, `mistakes.md`, and `discoveries.md` after recording these items._
 - **Pattern**: [Description] - [Why it matters]
 - **Mistake**: [What happened] - [How to avoid]
 - **Discovery**: [What was learned] - [How to apply]
 
 ## Next Steps
+- [ ] Update lessons-learned entries (patterns, mistakes, discoveries)
 - [ ] Immediate task 1
 - [ ] Follow-up task 2
 - [ ] Future consideration

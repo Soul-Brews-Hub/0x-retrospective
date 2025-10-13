@@ -14,16 +14,22 @@ This repository serves as the single source of truth for:
 
 ```
 0x-retrospective/
-├── participants/          # Individual participant retrospectives
-│   ├── 1-nazt/
-│   ├── 9-chocofroz/
-│   ├── 39-firstnapat/
-│   └── ...
-├── shared/               # Shared workshop content
-│   ├── workshop-sessions/
-│   ├── common-learnings.md
-│   └── patterns.md
-└── templates/            # Standard templates
+├── participants/                    # Individual participant retrospectives
+│   └── {participant-id}/
+│       ├── README.md                # Participant overview
+│       └── {YYYY-MM-DD_HH-MM}_retrospective.md
+├── lessons-learned/                 # Extracted patterns, mistakes, discoveries
+│   ├── README.md
+│   ├── {participant-id}/
+│   │   ├── patterns.md
+│   │   ├── mistakes.md
+│   │   └── discoveries.md
+│   └── shared/
+│       ├── workshop-patterns.md
+│       └── common-challenges.md
+├── shared/                          # Workshop-wide resources
+│   └── workshop-sessions/
+└── templates/                       # Standard templates
     └── retrospective-template.md
 ```
 
@@ -38,7 +44,7 @@ This repository serves as the single source of truth for:
 
 Organized learnings extracted from retrospectives:
 
-- **[Lessons Learned Index](./lessons-learned/)** - Overview and how to use
+- **[Lessons Learned Index](./lessons-learned/README.md)** - Overview and how to use
 - **Individual Learnings**:
   - [1-nazt](./lessons-learned/1-nazt/) - Patterns, mistakes, and discoveries
 - **Shared Learnings**:
@@ -51,18 +57,19 @@ Organized learnings extracted from retrospectives:
 
 1. **Create your namespace**: Create a directory under `participants/` using your participant ID
 2. **Add your README**: Create `participants/{your-id}/README.md` with your overview
-3. **Organize by date**: Use `YYYY/MM/` structure for retrospectives
+3. **Log retrospectives flat**: Add files directly under `participants/{your-id}/` using timestamped filenames (see below)
 4. **Follow the template**: Use `templates/retrospective-template.md` as a guide
-5. **Update CLAUDE.md**: Configure your `rrr` workflow to point here
+5. **Extract lessons**: Update `lessons-learned/{your-id}/patterns.md`, `mistakes.md`, and `discoveries.md` after each session
+6. **Update CLAUDE.md**: Configure your `rrr` workflow to point here
 
 ### File Naming Convention
 
 Retrospectives should follow this format:
 ```
-participants/{participant-id}/{YYYY}/{MM}/{YYYY-MM-DD_HH-MM}_retrospective.md
+participants/{participant-id}/{YYYY-MM-DD_HH-MM}_retrospective.md
 ```
 
-Example: `participants/1-nazt/2025/10/2025-10-13_04-32_retrospective.md`
+Example: `participants/1-nazt/2025-10-13_04-32_retrospective.md`
 
 ## Benefits
 

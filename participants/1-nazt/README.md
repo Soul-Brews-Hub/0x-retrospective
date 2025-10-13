@@ -11,9 +11,10 @@ Session retrospectives and learning documentation for Nat Weerawan's participati
 
 ### 2025
 - [2025-10-13_04-32](./2025-10-13_04-32_retrospective.md) - Organizational analysis and workflow understanding
+- [2025-10-13_04-56](./2025-10-13_04-56_retrospective.md) - Flat structure adoption and lessons extraction workflow
 
 ## Statistics
-- **Total Sessions**: 1
+- **Total Sessions**: 2
 - **First Session**: 2025-10-13
 - **Latest Session**: 2025-10-13
 - **Active Projects**: 2
@@ -22,6 +23,7 @@ Session retrospectives and learning documentation for Nat Weerawan's participati
 - Understanding Soul Brews Hub organization structure
 - Workshop pattern discovery and participant organization
 - Centralized retrospective workflow implementation
+- Lessons-learned extraction system for patterns, mistakes, and discoveries
 
 ---
 
