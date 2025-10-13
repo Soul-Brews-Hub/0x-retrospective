@@ -1,0 +1,77 @@
+# Soul Brews Hub - Retrospectives Repository
+
+Welcome to the centralized retrospective repository for all Soul Brews Hub workshop participants.
+
+## Purpose
+
+This repository serves as the single source of truth for:
+- Individual participant session retrospectives
+- Shared workshop session learnings
+- Aggregated insights and patterns
+- Common challenges and solutions
+
+## Structure
+
+```
+0x-retrospective/
+├── participants/          # Individual participant retrospectives
+│   ├── 1-nazt/
+│   ├── 9-chocofroz/
+│   ├── 39-firstnapat/
+│   └── ...
+├── shared/               # Shared workshop content
+│   ├── workshop-sessions/
+│   ├── common-learnings.md
+│   └── patterns.md
+└── templates/            # Standard templates
+    └── retrospective-template.md
+```
+
+## Participants
+
+- [1-nazt](./participants/1-nazt/) - Nat Weerawan
+- 9-chocofroz - *Coming soon*
+- 39-firstnapat - *Coming soon*
+- *(Add more participants as they join)*
+
+## How to Contribute
+
+### For Participants
+
+1. **Create your namespace**: Create a directory under `participants/` using your participant ID
+2. **Add your README**: Create `participants/{your-id}/README.md` with your overview
+3. **Organize by date**: Use `YYYY/MM/` structure for retrospectives
+4. **Follow the template**: Use `templates/retrospective-template.md` as a guide
+5. **Update CLAUDE.md**: Configure your `rrr` workflow to point here
+
+### File Naming Convention
+
+Retrospectives should follow this format:
+```
+participants/{participant-id}/{YYYY}/{MM}/{YYYY-MM-DD_HH-MM}_retrospective.md
+```
+
+Example: `participants/1-nazt/2025/10/2025-10-13_04-32_retrospective.md`
+
+## Benefits
+
+✅ **Single Source of Truth**: All retrospectives in one place
+✅ **Zero Conflicts**: Each participant has their own namespace
+✅ **Easy Discovery**: Browse everyone's learnings
+✅ **Knowledge Sharing**: Learn from other participants
+✅ **Progress Tracking**: Instructors can see all progress
+✅ **Aggregated Insights**: Combine learnings across the workshop
+
+## Viewing Retrospectives
+
+Browse the `participants/` directory to see individual retrospectives, or check `shared/` for workshop-wide insights.
+
+## Workshop Information
+
+**Organization**: [Soul Brews Hub](https://github.com/Soul-Brews-Hub)
+**Workshop Type**: Web Development & AI-Assisted Coding
+**Active Since**: October 2025
+
+---
+
+*Last Updated: 2025-10-13*
