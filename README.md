@@ -71,6 +71,26 @@ participants/{participant-id}/{YYYY-MM-DD_HH-MM}_retrospective.md
 
 Example: `participants/1-nazt/2025-10-13_04-32_retrospective.md`
 
+## RRR Workflow Quickstart
+
+1. Run your normal session work.
+2. Execute `rrr` (Retrospective) and fill out `templates/retrospective-template.md`.
+3. Save the file under `participants/{participant-id}/{YYYY-MM-DD_HH-MM}_retrospective.md`.
+4. Update `lessons-learned/{participant-id}/patterns.md`, `mistakes.md`, and `discoveries.md`.
+5. Commit and push.
+
+For a ready-made prompt you can hand to another AI, see `participants/1-nazt/2025-10-13_05-35_retrospective.md`.
+
+## Testing
+
+This repository is documentation-only. A placeholder command keeps CI green:
+
+```
+npm test
+```
+
+The script simply echoes “No automated tests configured for this documentation repository.” Add linting or spellcheck tooling as needed.
+
 ## Benefits
 
 ✅ **Single Source of Truth**: All retrospectives in one place
@@ -89,6 +109,7 @@ Browse the `participants/` directory to see individual retrospectives, or check 
 **Organization**: [Soul Brews Hub](https://github.com/Soul-Brews-Hub)
 **Workshop Type**: Web Development & AI-Assisted Coding
 **Active Since**: October 2025
+**Repository**: https://github.com/Soul-Brews-Hub/0x-retrospective
 
 ---
 
