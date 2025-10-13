@@ -1,0 +1,9 @@
+{
+  "name": "0x-retrospective",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Documentation repository for Soul Brews Hub retrospectives.",
+  "scripts": {
+    "test": "echo \"No automated tests configured for this documentation repository.\""
+  }
+}
