@@ -69,6 +69,16 @@ Reusable approaches and patterns that have proven effective.
 - Better context for responses
 **Related**: [2025-10-13_04-32](../../participants/1-nazt/2025-10-13_04-32_retrospective.md)
 
+### Pattern: Todo List for Multi-Phase Implementation
+**Context**: Implementing complex refactorings with multiple distinct phases
+**Implementation**: Create todo list at start with clear phases (Phase 1, Phase 2, etc.), mark in_progress/completed as you go
+**Benefits**:
+- Maintains focus across session
+- Provides progress visibility
+- Prevents forgetting steps
+- Creates audit trail
+**Related**: [2025-10-13_04-56](../../participants/1-nazt/2025-10-13_04-56_retrospective.md)
+
 ---
 
 *Last Updated: 2025-10-13*

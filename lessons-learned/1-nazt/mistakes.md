@@ -38,7 +38,15 @@ Errors made and lessons learned on how to avoid them.
 
 ## Communication
 
-*(No mistakes documented yet in this category)*
+### Mistake: Not Asking About User Preferences Upfront
+**What Happened**: Used `/tmp/` for temporary files, user had to request `.tmp/` directory instead
+**Why It Happened**: Didn't think to clarify local directory preferences before starting work
+**How to Avoid**:
+- Ask about preferences when patterns emerge
+- Clarify workspace conventions early
+- Check for existing conventions (like .gitignore patterns)
+**Solution**: Create `.tmp/` directory and update .gitignore
+**Discovered**: [2025-10-13_04-56](https://github.com/Soul-Brews-Hub/1-nazt-02-portfolio-vercel/issues/6)
 
 ---
 
