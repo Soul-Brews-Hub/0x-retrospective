@@ -82,3 +82,32 @@ Reference implementation: `participants/1-nazt/2025-10-13_05-35_retrospective.md
 
 - If you discover stale instructions, update the README/template in the same patch or open an issue.
 - For new tooling (linting, automation), document rationale in a retrospective and propose additions in `lessons-learned/shared/`.
+
+---
+
+## 9. Hand-Off Prompts & Issue Templates
+
+### AI Handoff Prompt
+Use when inviting another assistant to continue work:
+
+```
+You are collaborating inside https://github.com/Soul-Brews-Hub/0x-retrospective.
+
+- Read CLAUDE_PLAYBOOK.md before acting.
+- Work in a feature branch and keep commits scoped.
+- After changes, run `npm test`, record a retrospective in `participants/{id}/{YYYY-MM-DD_HH-MM}_retrospective.md`, and update lessons-learned files.
+- Share the branch name, retrospective path, and any remaining TODOs.
+```
+
+### GitHub CLI Issue With Attachments
+
+```
+gh issue create \
+  --title "Document flat RRR workflow updates" \
+  --body-file issue-notes.md \
+  --label documentation \
+  --attach participants/1-nazt/2025-10-13_05-35_retrospective.md \
+  --attach lessons-learned/1-nazt/patterns.md
+```
+
+Adapt the title, labels, body file, and attachments for your change set.
